@@ -673,7 +673,7 @@
             font-size: 15px;
         }
 
-        /* Team Section */
+        /* Team Section — disabled; uncomment block below to show Meet the Team
         .team-section {
             padding: 120px 0;
             position: relative;
@@ -746,6 +746,7 @@
             line-height: 1.6;
             font-size: 14px;
         }
+        */
 
         /* CTA Section */
         .cta-section {
@@ -980,7 +981,7 @@
             <ul class="nav-links">
                 <li><a href="#products">Products</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#team">Team</a></li>
+                <!-- <li><a href="#team">Team</a></li> -->
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -1974,7 +1975,7 @@
         </div>
     </section>
 
-    <!-- Team Section -->
+    <!-- Team Section (commented out — uncomment nav Team link, CSS block, footer link, and .team-member in script to restore)
     <section id="team" class="team-section">
         <div class="container">
             <h2 class="section-title">Meet the Team</h2>
@@ -2023,6 +2024,7 @@
             </div>
         </div>
     </section>
+    -->
 
     <!-- Contact Section -->
     <section id="contact" class="cta-section">
@@ -2077,7 +2079,7 @@
                         <h4 style="font-family: 'Orbitron', sans-serif; font-size: 14px; color: var(--electric-blue); margin-bottom: 20px; letter-spacing: 2px;">COMPANY</h4>
                         <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
                             <li><a href="#about" style="color: var(--light-gray); text-decoration: none; font-size: 14px; transition: color 0.3s;">About Us</a></li>
-                            <li><a href="#team" style="color: var(--light-gray); text-decoration: none; font-size: 14px; transition: color 0.3s;">Team</a></li>
+                            <!-- <li><a href="#team" style="color: var(--light-gray); text-decoration: none; font-size: 14px; transition: color 0.3s;">Team</a></li> -->
                             <li><a href="#contact" style="color: var(--light-gray); text-decoration: none; font-size: 14px; transition: color 0.3s;">Contact</a></li>
                         </ul>
                     </div>
@@ -2127,7 +2129,8 @@
         }, observerOptions);
 
         // Observe all animated elements
-        document.querySelectorAll('.stat-card, .product, .tech-item, .section-title, .section-subtitle, .team-member, .about-card').forEach(el => {
+        // Add .team-member when team section is uncommented
+        document.querySelectorAll('.stat-card, .product, .tech-item, .section-title, .section-subtitle, .about-card').forEach(el => {
             observer.observe(el);
         });
 
